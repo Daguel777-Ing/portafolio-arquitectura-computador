@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arquitectura del Computador — Base de Conocimientos</title>
+    <meta
+      name="description"
+      content="Portafolio universitario en formato Base de Conocimientos y manual de soporte técnico para la materia Arquitectura del Computador."
+    />
+    <meta property="og:title" content="Arquitectura del Computador — Base de Conocimientos" />
+    <meta
+      property="og:description"
+      content="Manual técnico de hardware, diagramas de flujo y resolución de fallas organizado por sesiones didácticas."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Barra superior de navegación global -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand-mark">Arquitectura del Computador</a>
+
+        <nav class="topbar-center-nav" aria-label="Navegación principal">
+          <a href="index.html" class="topbar-link is-active">Inicio</a>
+          <a href="estudiante.html" class="topbar-cta topbar-student-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <circle cx="9" cy="12" r="2.2" />
+              <path d="M14 10h4M14 14h4" />
+            </svg>
+            ESTUDIANTE
+          </a>
+        </nav>
+
+        <div class="topbar-spacer" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <!-- Encabezado principal del portafolio -->
+      <section class="hero-header" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div>
+            <p class="hero-kicker">Portafolio Universitario · Ingeniería y Hardware</p>
+            <h1 id="hero-title" class="hero-title">Arquitectura del Computador</h1>
+            <p class="hero-subtitle">
+              Base de Conocimientos y manual de soporte técnico para documentar prácticas de laboratorio,
+              arquitectura interna de computadores, diagramas de flujo y protocolos de troubleshooting.
+            </p>
+            <div class="hero-meta-line">
+              <span>5 Sesiones Didácticas</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Documentación de Hardware</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>Formato Manual Técnico</span>
+            </div>
+          </div>
+
+          <!-- Diagrama técnico ilustrativo de arquitectura Von Neumann / Bus del Sistema -->
+          <aside class="hero-diagram-panel" aria-label="Esquema general de arquitectura del computador">
+            <div class="diagram-panel-header">
+              <h2 class="diagram-panel-title">Modelo de Referencia del Sistema</h2>
+              <span class="diagram-panel-ref">ARQ-REF-00</span>
+            </div>
+            <svg
+              class="architecture-svg"
+              viewBox="0 0 460 270"
+              role="img"
+              aria-label="Diagrama de bloques: CPU, Unidad de Control, ALU, Registros, Bus del Sistema, Memoria Principal y Subsistemas de Entrada y Salida"
+            >
+              <!-- CPU Box -->
+              <g class="svg-node">
+                <rect x="20" y="16" width="210" height="148" rx="8" fill="#0b1222" stroke="#22d3ee" stroke-width="1.5" />
+                <text x="34" y="38" fill="#22d3ee" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">
+                  UNIDAD CENTRAL (CPU)
+                </text>
+                <rect x="34" y="50" width="84" height="44" rx="5" fill="#16213a" stroke="#38bdf8" stroke-opacity="0.5" />
+                <text x="76" y="76" text-anchor="middle" fill="#f1f5f9" font-family="DM Sans, sans-serif" font-size="11" font-weight="600">
+                  Control (UC)
+                </text>
+                <rect x="132" y="50" width="84" height="44" rx="5" fill="#16213a" stroke="#38bdf8" stroke-opacity="0.5" />
+                <text x="174" y="76" text-anchor="middle" fill="#f1f5f9" font-family="DM Sans, sans-serif" font-size="11" font-weight="600">
+                  ALU
+                </text>
+                <rect x="34" y="106" width="182" height="42" rx="5" fill="#16213a" stroke="#94a3b8" stroke-opacity="0.35" />
+                <text x="125" y="131" text-anchor="middle" fill="#cbd5e1" font-family="IBM Plex Mono, monospace" font-size="11">
+                  Registros / Caché L1-L2
+                </text>
+              </g>
+
+              <!-- Memoria Principal -->
+              <g class="svg-node">
+                <rect x="260" y="16" width="180" height="70" rx="8" fill="#0b1222" stroke="#10b981" stroke-width="1.5" />
+                <text x="350" y="45" text-anchor="middle" fill="#10b981" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">
+                  MEMORIA PRINCIPAL
+                </text>
+                <text x="350" y="66" text-anchor="middle" fill="#94a3b8" font-family="DM Sans, sans-serif" font-size="11">
+                  RAM · Direccionamiento
+                </text>
+              </g>
+
+              <!-- Controlador E/S -->
+              <g class="svg-node">
+                <rect x="260" y="98" width="180" height="66" rx="8" fill="#0b1222" stroke="#f59e0b" stroke-width="1.5" />
+                <text x="350" y="126" text-anchor="middle" fill="#f59e0b" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">
+                  SUBSISTEMA E/S
+                </text>
+                <text x="350" y="146" text-anchor="middle" fill="#94a3b8" font-family="DM Sans, sans-serif" font-size="11">
+                  PCIe · SATA · Periféricos
+                </text>
+              </g>
+
+              <!-- Bus del Sistema -->
+              <g class="svg-node">
+                <rect x="20" y="196" width="420" height="54" rx="8" fill="#16213a" stroke="#475569" stroke-width="1.2" />
+                <text x="230" y="219" text-anchor="middle" fill="#f1f5f9" font-family="IBM Plex Mono, monospace" font-size="11.5" font-weight="600">
+                  BUS DEL SISTEMA (DATOS · DIRECCIONES · CONTROL)
+                </text>
+                <text x="230" y="237" text-anchor="middle" fill="#94a3b8" font-family="DM Sans, sans-serif" font-size="11">
+                  Interconexión síncrona y señales de reloj
+                </text>
+              </g>
+
+              <!-- Conexiones verticales hacia el bus -->
+              <line x1="125" y1="164" x2="125" y2="196" stroke="#22d3ee" stroke-width="2" />
+              <line x1="350" y1="86" x2="350" y2="196" stroke="#10b981" stroke-width="1.6" stroke-dasharray="4 3" />
+              <line x1="378" y1="164" x2="378" y2="196" stroke="#f59e0b" stroke-width="2" />
+            </svg>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Área principal: Cuadrícula central con los 5 botones de Sesiones Didácticas -->
+      <section id="sesiones" class="sessions-section" aria-labelledby="sessions-heading">
+        <div class="container">
+          <div class="section-toolbar">
+            <div>
+              <h2 id="sessions-heading" class="section-heading">Índice de Sesiones Didácticas</h2>
+              <p class="section-lead">
+                Selecciona una sesión para acceder a su manual técnico, diagramas y registro de fallas.
+              </p>
+            </div>
+
+            <div class="toolbar-controls">
+              <div class="search-field">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <label for="sessionSearch" class="sr-only">Buscar sesión didáctica</label>
+                <input
+                  id="sessionSearch"
+                  class="search-input"
+                  type="search"
+                  placeholder="Filtrar sesión..."
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Cuadrícula central de 5 botones grandes -->
+          <div class="sessions-grid">
+            <!-- Sesión Didáctica 1 (enlaza a la plantilla sesion1.html) -->
+            <a
+              href="sesion1.html"
+              class="session-card"
+              data-keywords="sesion 1 cuadro comparativo infografia cpu herramientas presentacion ensayo critico futuro informatica"
+            >
+              <div>
+                <div class="session-card-top">
+                  <span class="session-index">MÓDULO 01</span>
+                  <span class="session-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <rect x="4" y="4" width="16" height="16" rx="2" />
+                      <rect x="9" y="9" width="6" height="6" />
+                      <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+                    </svg>
+                  </span>
+                </div>
+
+                <div class="session-card-body">
+                  <h3 class="session-title">Sesión Didáctica 1</h3>
+                  <span class="status-available">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 9.9-1" />
+                    </svg>
+                    Disponible
+                  </span>
+                  <div class="session-topics">
+                    <span class="topic-chip">
+                      <span class="topic-dot" aria-hidden="true"></span>
+                      Cuadro comparativo
+                    </span>
+                    <span class="topic-chip">
+                      <span class="topic-dot" aria-hidden="true"></span>
+                      Infografía
+                    </span>
+                    <span class="topic-chip">
+                      <span class="topic-dot" aria-hidden="true"></span>
+                      CPU y Herramientas
+                    </span>
+                    <span class="topic-chip">
+                      <span class="topic-dot" aria-hidden="true"></span>
+                      Ensayo Crítico
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="session-card-footer">
+                <span class="session-file-hint">sesion1.html</span>
+                <span class="session-arrow">Abrir plantilla →</span>
+              </div>
+            </a>
+
+            <!-- Sesión Didáctica 2 -->
+            <a
+              href="sesion2.html"
+              class="session-card"
+              data-keywords="sesion 2 identificacion de memoria comparacion especificaciones conexion dispositivos vit siragon hp"
+            >
+              <div>
+                <div class="session-card-top">
+                  <span class="session-index">MÓDULO 02</span>
+                  <span class="session-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M6 19v-8a6 6 0 0 1 12 0v8" />
+                      <path d="M4 19h16M8 15h8M9 11h6" />
+                    </svg>
+                  </span>
+                </div>
+
+                <div class="session-card-body">
+                  <h3 class="session-title">Sesión Didáctica 2</h3>
+                  <span class="status-available">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 9.9-1" />
+                    </svg>
+                    Disponible
+                  </span>
+                  <div class="session-topics">
+                    <span class="topic-chip">
+                      <span class="topic-dot" aria-hidden="true"></span>
+                      Identificación de Memoria
+                    </span>
+                    <span class="topic-chip">
+                      <span class="topic-dot" aria-hidden="true"></span>
+                      Comparación de Especificaciones
+                    </span>
+                    <span class="topic-chip">
+                      <span class="topic-dot" aria-hidden="true"></span>
+                      Conexión de Dispositivos
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="session-card-footer">
+                <span class="session-file-hint">sesion2.html</span>
+                <span class="session-arrow">Abrir plantilla →</span>
+              </div>
+            </a>
+
+            <!-- Sesión Didáctica 3 -->
+            <a
+              href="sesion3.html"
+              class="session-card"
+              data-locked="true"
+              data-keywords="sesion 3 cpu registros instrucciones alu"
+            >
+              <div>
+                <div class="session-card-top">
+                  <span class="session-index">MÓDULO 03</span>
+                  <span class="session-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
+                      <circle cx="12" cy="12" r="4" />
+                    </svg>
+                  </span>
+                </div>
+
+                <div class="session-card-body">
+                  <h3 class="session-title">Sesión Didáctica 3</h3>
+                  <span class="status-unavailable">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    No Disponible
+                  </span>
+                  <p class="session-summary">
+                    Sección bloqueada pendiente de documentación de ciclo de instrucción y rutas de datos.
+                  </p>
+                </div>
+              </div>
+
+              <div class="session-card-footer">
+                <span class="session-file-hint">sesion3.html</span>
+                <span class="session-arrow">Consultar estado →</span>
+              </div>
+            </a>
+
+            <!-- Sesión Didáctica 4 -->
+            <a
+              href="sesion4.html"
+              class="session-card"
+              data-locked="true"
+              data-keywords="sesion 4 entrada salida interrupciones almacenamiento"
+            >
+              <div>
+                <div class="session-card-top">
+                  <span class="session-index">MÓDULO 04</span>
+                  <span class="session-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <rect x="2" y="4" width="20" height="6" rx="2" />
+                      <rect x="2" y="14" width="20" height="6" rx="2" />
+                      <path d="M6 7h.01M6 17h.01M10 7h8M10 17h8" />
+                    </svg>
+                  </span>
+                </div>
+
+                <div class="session-card-body">
+                  <h3 class="session-title">Sesión Didáctica 4</h3>
+                  <span class="status-unavailable">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    No Disponible
+                  </span>
+                  <p class="session-summary">
+                    Sección bloqueada pendiente de registro sobre controladores de E/S, DMA e interrupciones.
+                  </p>
+                </div>
+              </div>
+
+              <div class="session-card-footer">
+                <span class="session-file-hint">sesion4.html</span>
+                <span class="session-arrow">Consultar estado →</span>
+              </div>
+            </a>
+
+            <!-- Sesión Didáctica 5 -->
+            <a
+              href="sesion5.html"
+              class="session-card"
+              data-locked="true"
+              data-keywords="sesion 5 mantenimiento fallas troubleshooting proyecto"
+            >
+              <div>
+                <div class="session-card-top">
+                  <span class="session-index">MÓDULO 05</span>
+                  <span class="session-icon-box" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                    </svg>
+                  </span>
+                </div>
+
+                <div class="session-card-body">
+                  <h3 class="session-title">Sesión Didáctica 5</h3>
+                  <span class="status-unavailable">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    No Disponible
+                  </span>
+                  <p class="session-summary">
+                    Sección bloqueada pendiente de casos integradores de soporte técnico y evaluación final.
+                  </p>
+                </div>
+              </div>
+
+              <div class="session-card-footer">
+                <span class="session-file-hint">sesion5.html</span>
+                <span class="session-arrow">Consultar estado →</span>
+              </div>
+            </a>
+          </div>
+
+          <div id="emptySearchState" class="empty-search-state" hidden>
+            No se encontraron sesiones que coincidan con tu búsqueda. Prueba con "1", "2" o "hardware".
+          </div>
+        </div>
+      </section>
+
+      <!-- Estructura del Manual Técnico -->
+      <section id="estructura" class="guide-section" aria-labelledby="guide-heading">
+        <div class="container">
+          <h2 id="guide-heading" class="section-heading">Estructura de la Base de Conocimientos</h2>
+          <p class="section-lead">
+            Cada sesión sigue un estándar uniforme de documentación universitaria y soporte técnico.
+          </p>
+
+          <div class="guide-grid">
+            <article class="guide-item">
+              <span class="guide-item-num">01. Procedimientos</span>
+              <h3>Tareas de Hardware</h3>
+              <p>
+                Registro ordenado de ensamblaje, medición de voltajes nominales, identificación de zócalos y listas de verificación.
+              </p>
+            </article>
+
+            <article class="guide-item">
+              <span class="guide-item-num">02. Arquitectura Visual</span>
+              <h3>Diagramas de Flujo</h3>
+              <p>
+                Esquemas técnicos de secuencia POST, flujo de instrucciones y mapas de interconexión entre subsistemas.
+              </p>
+            </article>
+
+            <article class="guide-item">
+              <span class="guide-item-num">03. Diagnóstico</span>
+              <h3>Matriz de Troubleshooting</h3>
+              <p>
+                Tabla estructurada por síntoma, causa probable, prueba instrumental con multímetro o POST y acción correctiva.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Buzón de Sugerencias y Correcciones del Docente -->
+      <section id="retroalimentacion" class="feedback-section" aria-labelledby="feedback-heading">
+        <div class="container">
+          <div class="feedback-card">
+            <div class="feedback-card-header">
+              <div class="feedback-header-top">
+                <span class="feedback-kicker">EVALUACIÓN Y RETROALIMENTACIÓN DOCENTE</span>
+                <span class="feedback-context-badge">Evaluando: Portafolio General</span>
+              </div>
+              <h2 id="feedback-heading" class="feedback-title">Buzón de Sugerencias y Correcciones</h2>
+              <p class="feedback-lead">
+                Espacio habilitado para que el docente deje observaciones, sugerencias o correcciones sobre el portafolio.
+              </p>
+            </div>
+
+            <form
+              id="teacherFeedbackForm"
+              class="feedback-form"
+              action="https://formsubmit.co/ajax/samuel.tg007@gmail.com"
+              method="POST"
+            >
+              <input
+                type="hidden"
+                name="_subject"
+                value="Retroalimentación Portafolio Arquitectura del Computador"
+              />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" id="evaluatedSessionInput" name="sesion_evaluada" value="Portafolio General" />
+
+              <div class="feedback-field">
+                <label for="teacherComments" class="feedback-label">
+                  Sugerencias o Correcciones <span class="feedback-required" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="teacherComments"
+                  name="teacherComments"
+                  class="feedback-textarea"
+                  rows="4"
+                  required
+                  placeholder="Escriba aquí sus sugerencias, observaciones o correcciones..."
+                ></textarea>
+              </div>
+
+              <div class="feedback-actions">
+                <div class="feedback-btn-group">
+                  <button type="submit" id="sendFeedbackBtn" class="btn-primary feedback-submit-btn">
+                    Enviar al correo del estudiante
+                  </button>
+                  <button type="button" id="openMailtoBtn" class="btn-ghost feedback-mailto-btn">
+                    Abrir en cliente de correo
+                  </button>
+                </div>
+                <p id="feedbackStatus" class="feedback-status" role="status" aria-live="polite" hidden></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Diálogo modal informativo para sesiones aún vacías (sesion2.html - sesion5.html) -->
+    <div id="lockedModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lockedModalTitle" hidden>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h2 id="lockedModalTitle" class="modal-title">Sesión Didáctica — No Disponible</h2>
+          <button id="closeModalBtn" class="modal-close" type="button" aria-label="Cerrar aviso">✕</button>
+        </div>
+        <p class="modal-body">
+          Esta sección del portafolio aún está vacía o bloqueada. Cuando el alumno documente esta práctica, deberá crear el archivo
+          <span id="lockedModalFile" class="modal-code">sesion2.html</span> tomando como base la plantilla de la Sesión 1.
+        </p>
+        <div class="modal-actions">
+          <button id="dismissModalBtn" class="btn-ghost" type="button">Cerrar</button>
+          <a href="sesion1.html" class="btn-primary">Ver plantilla sesion1.html</a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Portafolio Universitario · Arquitectura del Computador</p>
+        <p>Manual Técnico Estático (HTML5 · CSS3 · Vanilla JS)</p>
+      </div>
+    </footer>
+  </body>
+</html>

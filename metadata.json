@@ -1,0 +1,6 @@
+{
+  "name": "Arquitectura del Computador — Base de Conocimientos",
+  "description": "Portafolio universitario estático en formato Base de Conocimientos y manual de soporte técnico para la materia Arquitectura del Computador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

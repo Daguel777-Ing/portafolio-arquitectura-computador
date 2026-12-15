@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Credencial del Estudiante — Arquitectura del Computador</title>
+    <meta
+      name="description"
+      content="Credencial estudiantil y perfil académico del autor del portafolio digital de Arquitectura del Computador (UNETI)."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Barra de navegación global -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand-mark">Arquitectura del Computador</a>
+
+        <nav class="topbar-center-nav" aria-label="Navegación principal">
+          <a href="index.html" class="topbar-link">Inicio</a>
+          <a href="estudiante.html" class="topbar-cta topbar-student-btn is-active" aria-current="page">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <circle cx="9" cy="12" r="2.2" />
+              <path d="M14 10h4M14 14h4" />
+            </svg>
+            ESTUDIANTE
+          </a>
+        </nav>
+
+        <div class="topbar-spacer" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <main class="student-page">
+      <div class="container student-shell">
+        <div class="student-topbar-actions">
+          <a href="index.html" class="btn-back">← Volver al Portafolio</a>
+
+          <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a href="index.html">Inicio</a>
+            <span aria-hidden="true">/</span>
+            <span>Credencial del Estudiante</span>
+          </nav>
+        </div>
+
+        <!-- Tarjeta horizontal tipo Carnet ID Universitario / Credencial Profesional -->
+        <section class="id-card" aria-labelledby="id-card-heading">
+          <!-- Cinta superior institucional -->
+          <div class="id-card-ribbon">
+            <div class="id-ribbon-brand">
+              <span class="id-institution-tag">UNETI</span>
+              <div>
+                <p class="id-ribbon-kicker">Autor del Portafolio Digital</p>
+                <h1 id="id-card-heading" class="id-ribbon-title">
+                  Credencial de Identificación Estudiantil
+                </h1>
+              </div>
+            </div>
+
+            <div class="id-ribbon-chip-group">
+              <div class="id-smart-chip" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <span class="id-serial-code">ID-UNETI-ARQ-01</span>
+            </div>
+          </div>
+
+          <!-- Cuerpo horizontal del Carnet -->
+          <div class="id-card-body">
+            <!-- Columna izquierda: Fotografía profesional 3:4 -->
+            <div class="id-photo-column">
+              <div id="studentPhotoFrame" class="id-photo-frame">
+                <img
+                  id="studentPhotoImg"
+                  src="assets/foto-estudiante.jpg"
+                  alt="Fotografía profesional del estudiante"
+                  class="id-photo-img"
+                />
+                <div id="studentPhotoFallback" class="id-photo-fallback" hidden>
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <circle cx="12" cy="10" r="3" />
+                    <path d="M7 18c1.2-2.2 3-3 5-3s3.8.8 5 3" />
+                  </svg>
+                  <p>Espacio reservado para fotografía profesional del estudiante — sin avatar</p>
+                </div>
+              </div>
+              <span class="id-photo-path">assets/foto-estudiante.jpg</span>
+            </div>
+
+            <!-- Columna derecha: Datos de identificación + Presentación -->
+            <div class="id-details-column">
+              <!-- EDITAR AQUÍ: Datos personales del estudiante -->
+              <dl class="id-fields-grid">
+                <div class="id-field id-field-wide">
+                  <dt>Institución</dt>
+                  <dd>Universidad Nacional Experimental de las Telecomunicaciones e Informática (UNETI)</dd>
+                </div>
+
+                <div class="id-field">
+                  <dt>Unidad Curricular</dt>
+                  <dd>Arquitectura del Computador</dd>
+                </div>
+
+                <div class="id-field">
+                  <dt>Programa / Trayecto</dt>
+                  <dd>Ingeniería en Informática · Trayecto 1</dd>
+                </div>
+
+                <div class="id-field">
+                  <dt>Nombre y Apellidos</dt>
+                  <dd>[Nombre y Apellidos del Estudiante]</dd>
+                </div>
+
+                <div class="id-field">
+                  <dt>Cédula de Identidad</dt>
+                  <dd class="id-mono-value">V-00.000.000</dd>
+                </div>
+              </dl>
+
+              <!-- Presentación académica y profesional integrada al carnet -->
+              <div class="id-bio-panel">
+                <h2 class="id-bio-title">Presentación Académica y Profesional</h2>
+                <p class="id-bio-text">
+                  Soy estudiante de Ingeniería en Informática en la UNETI, con marcado interés en el estudio de la arquitectura interna del computador, el diagnóstico físico de componentes y el mantenimiento preventivo y correctivo de equipos. A través de este portafolio documento mis prácticas técnicas de hardware y análisis de sistemas, con el propósito de fortalecer mi criterio de ingeniería y aportar soluciones informáticas eficientes, confiables y adaptadas a las necesidades reales de nuestro entorno.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Autor del Portafolio Digital · Arquitectura del Computador</p>
+        <p><a href="index.html">Volver al índice principal</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

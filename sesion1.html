@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sesión Didáctica 1 — Arquitectura del Computador</title>
+    <meta
+      name="description"
+      content="Sesión Didáctica 1 de Arquitectura del Computador: Cuadro comparativo entre computadoras actuales y cuánticas e infografía de algoritmo cuántico."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Barra de navegación global -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand-mark">Arquitectura del Computador</a>
+
+        <nav class="topbar-center-nav" aria-label="Navegación principal">
+          <a href="index.html" class="topbar-link">Inicio</a>
+          <a href="estudiante.html" class="topbar-cta topbar-student-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <circle cx="9" cy="12" r="2.2" />
+              <path d="M14 10h4M14 14h4" />
+            </svg>
+            ESTUDIANTE
+          </a>
+        </nav>
+
+        <div class="topbar-spacer" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <!-- Encabezado de la sesión -->
+    <section class="session-hero">
+      <div class="container">
+        <div class="session-hero-top">
+          <a href="index.html" class="btn-back">← Volver al Inicio</a>
+
+          <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a href="index.html">Inicio</a>
+            <span aria-hidden="true">/</span>
+            <span>Sesión Didáctica 1</span>
+          </nav>
+        </div>
+
+        <p class="hero-kicker">Base de Conocimientos · Módulo 01</p>
+        <h1 class="session-hero-title">Sesión Didáctica 1: Computación Clásica y Cuántica</h1>
+        <p class="session-hero-desc">
+          Material de estudio comparativo entre arquitecturas de cómputo actuales y sistemas cuánticos,
+          junto con el espacio asignado para la infografía de algoritmos cuánticos.
+        </p>
+
+        <div class="hero-meta-line">
+          <span>Código: ARQ-S01</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span>Materia: Arquitectura del Computador</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span>4 Recursos Didácticos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cuerpo principal de la Base de Conocimientos -->
+    <main class="container kb-layout">
+      <!-- Índice lateral simplificado -->
+      <aside class="kb-sidebar" aria-label="Índice de la sesión">
+        <h2 class="kb-sidebar-title">Contenido del Manual</h2>
+        <ul class="kb-toc">
+          <li>
+            <a href="#cuadro-comparativo" class="is-current">
+              <span class="kb-toc-num">01</span> Cuadro Comparativo
+            </a>
+          </li>
+          <li>
+            <a href="#infografia">
+              <span class="kb-toc-num">02</span> Infografía
+            </a>
+          </li>
+          <li>
+            <a href="#cpu-herramientas">
+              <span class="kb-toc-num">03</span> CPU y Herramientas
+            </a>
+          </li>
+          <li>
+            <a href="#ensayo-critico">
+              <span class="kb-toc-num">04</span> Ensayo Crítico
+            </a>
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Secciones documentales -->
+      <div class="kb-content">
+        <!-- SECCIÓN 01: Cuadro Comparativo (Computadoras Actuales vs. Cuánticos) -->
+        <section id="cuadro-comparativo" class="kb-section" aria-labelledby="cuadro-title">
+          <div class="kb-section-header">
+            <h2 id="cuadro-title" class="kb-section-title">
+              01. Cuadro Comparativo (Computadoras Actuales vs. Cuánticos)
+            </h2>
+            <span class="kb-section-ref">SEC-01 · GENIALLY</span>
+          </div>
+
+          <div class="embed-toolbar">
+            <p class="embed-note">
+              Presentación interactiva embebida. Si prefieres verla a pantalla completa, ábrela en una pestaña nueva.
+            </p>
+            <a
+              href="https://view.genially.com/6b0340930072f54dce04c958"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-external"
+            >
+              Abrir en pestaña nueva ↗
+            </a>
+          </div>
+
+          <div class="embed-frame-wrap">
+            <iframe
+              title="// COMPARative Table"
+              frameborder="0"
+              width="1200"
+              height="675"
+              src="https://view.genially.com/6b0340930072f54dce04c958"
+              type="text/html"
+              allowscriptaccess="always"
+              allowfullscreen="true"
+              scrolling="yes"
+              allownetworking="all"
+            ></iframe>
+          </div>
+        </section>
+
+        <!-- SECCIÓN 02: Infografía (Algoritmo Cuántico) -->
+        <section id="infografia" class="kb-section" aria-labelledby="infografia-title">
+          <div class="kb-section-header">
+            <h2 id="infografia-title" class="kb-section-title">
+              02. Infografía (Algoritmo Cuántico)
+            </h2>
+            <span class="kb-section-ref">SEC-02 · ALGORITMO DE GROVER</span>
+          </div>
+
+          <div class="embed-toolbar">
+            <p class="embed-note">
+              Haz clic sobre la infografía para abrir el visor ampliado a pantalla completa.
+            </p>
+            <div class="infographic-actions">
+              <button id="openLightboxBtn" type="button" class="btn-ghost">
+                Ver en pantalla completa
+              </button>
+              <a
+                href="assets/Algoritmo_Cuántico_de_Grover.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-ghost"
+              >
+                Abrir imagen ↗
+              </a>
+              <a
+                href="assets/Algoritmo_Cuántico_de_Grover.png"
+                download="Algoritmo_Cuántico_de_Grover.png"
+                class="btn-external"
+              >
+                Descargar alta resolución ↓
+              </a>
+            </div>
+          </div>
+
+          <figure class="infographic-figure">
+            <button
+              id="infographicTrigger"
+              type="button"
+              class="infographic-trigger"
+              aria-label="Ampliar infografía del Algoritmo Cuántico de Grover en pantalla completa"
+            >
+              <img
+                src="assets/Algoritmo_Cuántico_de_Grover.png"
+                alt="Infografía del Algoritmo Cuántico de Grover: Aceleración de búsquedas de O(N) a O(√N), fases de Superposición, Oráculo, Amplificación y Medición, y aplicaciones en ciberseguridad y optimización."
+                class="infographic-img"
+              />
+            </button>
+            <figcaption class="infographic-caption">
+              Algoritmo Cuántico de Grover: aceleración cuadrática de búsquedas no estructuradas (clic en la imagen para ampliar).
+            </figcaption>
+          </figure>
+        </section>
+
+        <!-- SECCIÓN 03: CPU y Herramientas (Presentación Interactiva) -->
+        <section id="cpu-herramientas" class="kb-section" aria-labelledby="cpu-herramientas-title">
+          <div class="kb-section-header">
+            <h2 id="cpu-herramientas-title" class="kb-section-title">
+              03. CPU y Herramientas (Presentación Interactiva)
+            </h2>
+            <span class="kb-section-ref">SEC-03 · LÁMINAS INTERACTIVAS</span>
+          </div>
+
+          <div id="slideViewerShell" class="slide-viewer-shell">
+            <div class="slide-controls-bar">
+              <span id="slideIndicator" class="slide-indicator" aria-live="polite">
+                Lámina 1 / —
+              </span>
+
+              <div class="slide-controls-actions">
+                <div class="zoom-group" role="group" aria-label="Controles de zoom de láminas">
+                  <button id="zoomOutBtn" type="button" class="btn-ghost" aria-label="Reducir zoom">
+                    -
+                  </button>
+                  <button id="zoomResetBtn" type="button" class="btn-ghost is-zoom-active" aria-label="Restablecer zoom al 100%">
+                    100%
+                  </button>
+                  <button id="zoomInBtn" type="button" class="btn-ghost" aria-label="Aumentar zoom">
+                    +
+                  </button>
+                </div>
+
+                <button id="viewerFullscreenBtn" type="button" class="btn-external">
+                  Ver en pantalla completa
+                </button>
+              </div>
+            </div>
+
+            <div id="slideViewerContainer" class="slide-viewer-container" tabindex="0" aria-label="Visor de láminas de CPU y Herramientas">
+              <div id="slideViewerStatus" class="slide-viewer-status">
+                Cargando láminas de la presentación...
+              </div>
+              <div id="slidePages" class="slide-pages"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECCIÓN 04: Ensayo Crítico (Futuro de la Informática) -->
+        <section id="ensayo-critico" class="kb-section" aria-labelledby="ensayo-section-title">
+          <div class="kb-section-header">
+            <h2 id="ensayo-section-title" class="kb-section-title">
+              04. Ensayo Crítico (Futuro de la Informática)
+            </h2>
+            <span class="kb-section-ref">SEC-04 · ARTÍCULO CRÍTICO</span>
+          </div>
+
+          <div class="essay-toolbar">
+            <span class="essay-meta-label">1 cuartilla · 25 líneas</span>
+
+            <div class="essay-controls">
+              <div class="zoom-group" role="group" aria-label="Tamaño de letra del ensayo">
+                <button id="essayFontDecBtn" type="button" class="btn-ghost" aria-label="Reducir tamaño de letra">
+                  A-
+                </button>
+                <button id="essayFontResetBtn" type="button" class="btn-ghost is-zoom-active" aria-label="Tamaño de letra al 100%">
+                  100%
+                </button>
+                <button id="essayFontIncBtn" type="button" class="btn-ghost" aria-label="Aumentar tamaño de letra">
+                  A+
+                </button>
+              </div>
+
+              <button id="essayThemeToggleBtn" type="button" class="btn-external" aria-pressed="false">
+                Modo claro
+              </button>
+            </div>
+          </div>
+
+          <article id="essayArticle" class="essay-article">
+            <img
+              src="assets/futuro-informatica.png"
+              alt="Ilustración sobre el futuro de la ingeniería en informática y nuevas arquitecturas de cómputo"
+              class="essay-banner-img"
+            />
+
+            <div class="essay-body">
+              <p class="essay-kicker">Ensayo Crítico: Futuro de la Ingeniería en Informática</p>
+              <h3 class="essay-title">Título: Más allá del monitor: ¿Qué nos espera a los futuros ingenieros en informática?</h3>
+              <p>En la actualidad casi todas las cosas que hacemos pasan a través de una computadora o de un teléfono, pero raramente pensamos en cómo está evolucionando por dentro. Durante d é cadas hemos ido construyendo m á quinas más rápidas haciendo más pequeños los componentes y aumentando la potencia en el mismo espacio. Sin embargo, ese camino ya se ha acercado al límite físico y actualmente están naciendo nuevas formas de construir el cerebro de las máquinas.</p>
+              <p>Ahora se habla de chips para la Inteligencia Artificial, procesadores que gastan poca electricidad, hasta computadoras cuánticas que calculan en pocos minutos lo que antes tardaban años, todo esto cambia lo que hará un ingeniero en informática; ya no bastar á para ser bueno en la materia , conocer un poco de programación , hacer un código, formatear un equipo; tenemos que conocer cómo hablar con esas máquinas nuevas y cómo usarlas para resolver problemas reales.</p>
+              <p>Desde nuestra realidad en Venezuela, el reto es mucho más interesante. Aquí muchas veces trabajamos con computadoras de hace varios años, cuidando el presupuesto y resolviendo con lo que tenemos a la mano, mientras en el resto del mundo avanzan rápido con equipos carísimos. Pero esto también nos da una ventaja enorme: nos obliga a ser creativos, a exprimir al máximo cada recurso y a aprender a usar herramientas en la nube para no quedarnos atrás.</p>
+              <p>En el futuro, la informática no será solo para unos pocos con computadoras gigantes en un laboratorio. Las nuevas arquitecturas harán que la tecnología sea más inteligente, más rápida y más cercana a nuestra vida diaria, desde la medicina hasta la educación. Como futuros ingenieros, nuestra misión no es temerle a que las máquinas hagan más cosas solas, sino prepararnos con ganas, mantener la curiosidad despierta y usar ese conocimiento para construir soluciones que de verdad ayuden a nuestro país y al mundo.</p>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- Visor ampliado a pantalla completa (Lightbox) -->
+    <div
+      id="imageLightbox"
+      class="lightbox-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxTitle"
+      hidden
+    >
+      <div class="lightbox-header">
+        <h2 id="lightboxTitle" class="lightbox-title">
+          Algoritmo Cuántico de Grover — Vista ampliada
+        </h2>
+        <div class="lightbox-controls">
+          <button id="toggleZoomBtn" type="button" class="btn-ghost" aria-pressed="false">
+            Ampliar zoom
+          </button>
+          <a
+            href="assets/Algoritmo_Cuántico_de_Grover.png"
+            download="Algoritmo_Cuántico_de_Grover.png"
+            class="btn-external"
+          >
+            Descargar alta resolución ↓
+          </a>
+          <button id="closeLightboxBtn" type="button" class="btn-primary">
+            Cerrar ✕
+          </button>
+        </div>
+      </div>
+
+      <div id="lightboxStage" class="lightbox-stage">
+        <img
+          id="lightboxImage"
+          src="assets/Algoritmo_Cuántico_de_Grover.png"
+          alt="Vista ampliada de la infografía del Algoritmo Cuántico de Grover"
+          class="lightbox-img"
+        />
+      </div>
+    </div>
+
+    <!-- Buzón de Sugerencias y Correcciones del Docente -->
+    <section id="retroalimentacion" class="feedback-section" aria-labelledby="feedback-heading">
+      <div class="container">
+        <div class="feedback-card">
+          <div class="feedback-card-header">
+            <div class="feedback-header-top">
+              <span class="feedback-kicker">EVALUACIÓN Y RETROALIMENTACIÓN DOCENTE</span>
+              <span class="feedback-context-badge">Evaluando: Sesión Didáctica 1</span>
+            </div>
+            <h2 id="feedback-heading" class="feedback-title">Buzón de Sugerencias y Correcciones</h2>
+            <p class="feedback-lead">
+              Espacio habilitado para que el docente deje observaciones, sugerencias o correcciones sobre el portafolio.
+            </p>
+          </div>
+
+          <form
+            id="teacherFeedbackForm"
+            class="feedback-form"
+            action="https://formsubmit.co/ajax/samuel.tg007@gmail.com"
+            method="POST"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="Retroalimentación Portafolio Arquitectura del Computador"
+            />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" id="evaluatedSessionInput" name="sesion_evaluada" value="Sesión Didáctica 1" />
+
+            <div class="feedback-field">
+              <label for="teacherComments" class="feedback-label">
+                Sugerencias o Correcciones <span class="feedback-required" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="teacherComments"
+                name="teacherComments"
+                class="feedback-textarea"
+                rows="4"
+                required
+                placeholder="Escriba aquí sus sugerencias, observaciones o correcciones..."
+              ></textarea>
+            </div>
+
+            <div class="feedback-actions">
+              <div class="feedback-btn-group">
+                <button type="submit" id="sendFeedbackBtn" class="btn-primary feedback-submit-btn">
+                  Enviar al correo del estudiante
+                </button>
+                <button type="button" id="openMailtoBtn" class="btn-ghost feedback-mailto-btn">
+                  Abrir en cliente de correo
+                </button>
+              </div>
+              <p id="feedbackStatus" class="feedback-status" role="status" aria-live="polite" hidden></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Sesión Didáctica 1 · Arquitectura del Computador</p>
+        <p><a href="index.html">Volver al índice principal</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

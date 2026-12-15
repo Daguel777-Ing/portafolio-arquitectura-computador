@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sesión Didáctica 2 — Arquitectura del Computador</title>
+    <meta
+      name="description"
+      content="Sesión Didáctica 2 de Arquitectura del Computador: Identificación de Memoria, Comparación de Especificaciones y Conexión de Dispositivos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Barra de navegación global -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand-mark">Arquitectura del Computador</a>
+
+        <nav class="topbar-center-nav" aria-label="Navegación principal">
+          <a href="index.html" class="topbar-link">Inicio</a>
+          <a href="estudiante.html" class="topbar-cta topbar-student-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <circle cx="9" cy="12" r="2.2" />
+              <path d="M14 10h4M14 14h4" />
+            </svg>
+            ESTUDIANTE
+          </a>
+        </nav>
+
+        <div class="topbar-spacer" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <!-- Encabezado de la sesión -->
+    <section class="session-hero">
+      <div class="container">
+        <div class="session-hero-top">
+          <a href="index.html" class="btn-back">← Volver al Inicio</a>
+
+          <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a href="index.html">Inicio</a>
+            <span aria-hidden="true">/</span>
+            <span>Sesión Didáctica 2</span>
+          </nav>
+        </div>
+
+        <p class="hero-kicker">Base de Conocimientos · Módulo 02</p>
+        <h1 class="session-hero-title">Sesión Didáctica 2: Memoria, Especificaciones y Conectividad</h1>
+        <p class="session-hero-desc">
+          Espacio de trabajo estructurado para microvídeos técnicos de laboratorio y cuadro comparativo interactivo de hardware.
+        </p>
+
+        <div class="hero-meta-line">
+          <span>Código: ARQ-S02</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span>Materia: Arquitectura del Computador</span>
+          <span class="meta-sep" aria-hidden="true">·</span>
+          <span>3 Recursos Didácticos</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cuerpo principal de la Base de Conocimientos -->
+    <main class="container kb-layout">
+      <!-- Índice lateral -->
+      <aside class="kb-sidebar" aria-label="Índice de la sesión">
+        <h2 class="kb-sidebar-title">Contenido del Manual</h2>
+        <ul class="kb-toc">
+          <li>
+            <a href="#identificacion-memoria" class="is-current">
+              <span class="kb-toc-num">01</span> Identificación de Memoria
+            </a>
+          </li>
+          <li>
+            <a href="#comparacion-especificaciones">
+              <span class="kb-toc-num">02</span> Comparación de Especificaciones
+            </a>
+          </li>
+          <li>
+            <a href="#conexion-dispositivos">
+              <span class="kb-toc-num">03</span> Conexión de Dispositivos
+            </a>
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Secciones documentales -->
+      <div class="kb-content">
+        <!-- ESPACIO 1: 01. Identificación de Memoria (Microvídeo) -->
+        <section id="identificacion-memoria" class="kb-section" aria-labelledby="memoria-title">
+          <div class="kb-section-header">
+            <h2 id="memoria-title" class="kb-section-title">
+              01. Identificación de Memoria (Microvídeo)
+            </h2>
+            <span class="kb-section-ref">SEC-01 · MICROVÍDEO</span>
+          </div>
+
+          <div class="video-player-frame">
+            <video class="video-player" controls preload="metadata" playsinline>
+              <source src="assets/video-memorias.mp4" type="video/mp4" />
+              Tu navegador no admite la reproducción de video HTML5.
+            </video>
+          </div>
+        </section>
+
+        <!-- ESPACIO 2: 02. Comparación de Especificaciones -->
+        <section id="comparacion-especificaciones" class="kb-section" aria-labelledby="specs-title">
+          <div class="kb-section-header">
+            <h2 id="specs-title" class="kb-section-title">
+              02. Comparación de Especificaciones
+            </h2>
+            <span class="kb-section-ref">SEC-02 · TABLA INTERACTIVA</span>
+          </div>
+
+          <!-- Widget externo vistoso estilo Notion / Airtable -->
+          <div id="specsWidget" class="ext-widget" data-density="expanded" data-active-team="all">
+            <div class="ext-widget-header">
+              <div class="ext-filter-group" role="group" aria-label="Filtrar o resaltar por equipo">
+                <button type="button" class="ext-filter-btn is-active" data-team="all" aria-pressed="true">
+                  Todos
+                </button>
+                <button type="button" class="ext-filter-btn" data-team="vit" aria-pressed="false">
+                  Equipo 1: VIT
+                </button>
+                <button type="button" class="ext-filter-btn" data-team="siragon" aria-pressed="false">
+                  Equipo 2: Síragon
+                </button>
+                <button type="button" class="ext-filter-btn" data-team="hp" aria-pressed="false">
+                  Equipo 3: HP
+                </button>
+              </div>
+
+              <button id="specsDensityBtn" type="button" class="ext-density-btn" aria-pressed="false">
+                Vista compacta
+              </button>
+            </div>
+
+            <div class="ext-table-scroll">
+              <table id="specsTable" class="ext-table">
+                <thead>
+                  <tr>
+                    <th scope="col" data-col="feature">Característica</th>
+                    <th scope="col" data-col="vit">Equipo 1: VIT (Escritorio)</th>
+                    <th scope="col" data-col="siragon">Equipo 2: Síragon (Laptop)</th>
+                    <th scope="col" data-col="hp">Equipo 3: HP (Escritorio / Oficina)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-spec="model" tabindex="0">
+                    <th scope="row" data-col="feature">Modelo referencial</th>
+                    <td data-col="vit">VIT E1110-01</td>
+                    <td data-col="siragon">Síragon NB-3100</td>
+                    <td data-col="hp">HP Compaq Pro 6300 SFF</td>
+                  </tr>
+                  <tr data-spec="cpu" tabindex="0">
+                    <th scope="row" data-col="feature">Procesador (CPU)</th>
+                    <td data-col="vit">Intel Pentium Dual-Core E5700</td>
+                    <td data-col="siragon">Intel Core i3-3110M</td>
+                    <td data-col="hp">Intel Core i5-3470</td>
+                  </tr>
+                  <tr data-spec="ram" tabindex="0">
+                    <th scope="row" data-col="feature">Memoria RAM</th>
+                    <td data-col="vit">4 GB DDR3</td>
+                    <td data-col="siragon">6 GB DDR3</td>
+                    <td data-col="hp">8 GB DDR3</td>
+                  </tr>
+                  <tr data-spec="storage" tabindex="0">
+                    <th scope="row" data-col="feature">Almacenamiento</th>
+                    <td data-col="vit">Disco duro mecánico (HDD) de 320 GB</td>
+                    <td data-col="siragon">Disco duro mecánico (HDD) de 500 GB</td>
+                    <td data-col="hp">Disco sólido (SSD) de 240 GB</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="ext-insights" aria-labelledby="specs-insights-title">
+              <h3 id="specs-insights-title" class="ext-insights-title">
+                Explicación de las diferencias encontradas
+              </h3>
+
+              <div class="ext-insights-grid">
+                <article class="ext-insight-card" data-spec-card="cpu">
+                  <h4 class="ext-insight-heading">Sobre el procesador (el cerebro):</h4>
+                  <p class="ext-insight-text">
+                    La computadora VIT tiene un procesador viejo de dos núcleos que sirve tranquilo para hacer una sola tarea a la vez, pero si abres varias cosas se pone pesada. La laptop Síragon es un poco más ágil porque su procesador Core i3 se reparte mejor el trabajo y además gasta menos energía. La HP es la más rápida de las tres porque trae un Core i5 con cuatro núcleos de verdad, así que responde mucho mejor cuando le pides varias cosas juntas.
+                  </p>
+                </article>
+
+                <article class="ext-insight-card" data-spec-card="ram">
+                  <h4 class="ext-insight-heading">Sobre la memoria RAM (la mesa de trabajo):</h4>
+                  <p class="ext-insight-text">
+                    Imagina que la RAM es el tamaño de una mesa donde pones lo que estás usando ahorita. La VIT tiene una mesa pequeña de 4 GB, donde caben poquitas cosas antes de que se llene y se ponga lenta. La Síragon tiene una mesa mediana de 6 GB, así que puedes tener el navegador, música y un documento abiertos sin tanto problema. La HP tiene la mesa más grande (8 GB), por eso aguanta varios programas abiertos al mismo tiempo sin trancarse.
+                  </p>
+                </article>
+
+                <article class="ext-insight-card" data-spec-card="storage">
+                  <h4 class="ext-insight-heading">Sobre el almacenamiento (el archivo donde se guarda todo):</h4>
+                  <p class="ext-insight-text">
+                    Tanto la VIT como la Síragon usan discos duros tradicionales, que son como gavetas grandes (320 GB y 500 GB) donde cabe bastante información, pero tardan un rato en buscar y abrir los programas cuando enciendes la máquina. En cambio, la HP trae un disco sólido (SSD de 240 GB); aunque le caben menos archivos que a la Síragon, es muchísimo más rápido y hace que la computadora prenda y abra todo en pocos segundos.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ESPACIO 3: 03. Conexión de Dispositivos (Microvídeo) -->
+        <section id="conexion-dispositivos" class="kb-section" aria-labelledby="conexion-title">
+          <div class="kb-section-header">
+            <h2 id="conexion-title" class="kb-section-title">
+              03. Conexión de Dispositivos (Microvídeo)
+            </h2>
+            <span class="kb-section-ref">SEC-03 · MICROVÍDEO</span>
+          </div>
+
+          <div class="video-player-frame">
+            <video class="video-player" controls preload="metadata" playsinline>
+              <source src="assets/video-dispositivos.mp4" type="video/mp4" />
+              Tu navegador no admite la reproducción de video HTML5.
+            </video>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Buzón de Sugerencias y Correcciones del Docente -->
+    <section id="retroalimentacion" class="feedback-section" aria-labelledby="feedback-heading">
+      <div class="container">
+        <div class="feedback-card">
+          <div class="feedback-card-header">
+            <div class="feedback-header-top">
+              <span class="feedback-kicker">EVALUACIÓN Y RETROALIMENTACIÓN DOCENTE</span>
+              <span class="feedback-context-badge">Evaluando: Sesión Didáctica 2</span>
+            </div>
+            <h2 id="feedback-heading" class="feedback-title">Buzón de Sugerencias y Correcciones</h2>
+            <p class="feedback-lead">
+              Espacio habilitado para que el docente deje observaciones, sugerencias o correcciones sobre el portafolio.
+            </p>
+          </div>
+
+          <form
+            id="teacherFeedbackForm"
+            class="feedback-form"
+            action="https://formsubmit.co/ajax/samuel.tg007@gmail.com"
+            method="POST"
+          >
+            <input
+              type="hidden"
+              name="_subject"
+              value="Retroalimentación Portafolio Arquitectura del Computador"
+            />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" id="evaluatedSessionInput" name="sesion_evaluada" value="Sesión Didáctica 2" />
+
+            <div class="feedback-field">
+              <label for="teacherComments" class="feedback-label">
+                Sugerencias o Correcciones <span class="feedback-required" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="teacherComments"
+                name="teacherComments"
+                class="feedback-textarea"
+                rows="4"
+                required
+                placeholder="Escriba aquí sus sugerencias, observaciones o correcciones..."
+              ></textarea>
+            </div>
+
+            <div class="feedback-actions">
+              <div class="feedback-btn-group">
+                <button type="submit" id="sendFeedbackBtn" class="btn-primary feedback-submit-btn">
+                  Enviar al correo del estudiante
+                </button>
+                <button type="button" id="openMailtoBtn" class="btn-ghost feedback-mailto-btn">
+                  Abrir en cliente de correo
+                </button>
+              </div>
+              <p id="feedbackStatus" class="feedback-status" role="status" aria-live="polite" hidden></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Sesión Didáctica 2 · Arquitectura del Computador</p>
+        <p><a href="index.html">Volver al índice principal</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
